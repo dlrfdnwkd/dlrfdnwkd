@@ -52,7 +52,7 @@
 | 프로젝트 | 무엇을 | 내가 맡은 일 | 기술 |
 |---|---|---|---|
 | [Team MLD](https://github.com/dlrfdnwkd/Team_MLD)<br>2019, 3인 팀 | 카메라로 차종과 번호판 인식 | 카메라 두 대를 동시에 인식하고, 여러 프레임의 결과를 모아 번호를 정하기 | C, YOLO, MySQL |
-| [Webponent](https://github.com/dlrfdnwkd/Webponent)<br>2019, 개인 | 엑셀의 특허 정보를 웹 차트로 | 전체. 엑셀을 읽어 JSON으로 보내고 등록 연도별 차트 그리기 | Spring MVC, MySQL |
+| [Webponent](https://github.com/dlrfdnwkd/Webponent)<br>2019, 개인 | 엑셀의 특허 정보를 웹 차트로 | 전체. 엑셀을 읽어 JSON으로 보내고 Webponent 차트 컴포넌트로 등록 연도별 차트 그리기 | Spring MVC, MySQL |
 | [가계부](https://github.com/dlrfdnwkd/openSource)<br>2018, 3인 팀 | 달력에 수입·지출·일정을 적는 데스크톱 프로그램 | 로그인, 수입·지출·일정 입력, 목표 금액, 월별 보고서 | JavaFX, MySQL |
 | [ATM](https://github.com/dlrfdnwkd/ATM)<br>2023, 개인 | 계층을 나누고 테스트를 쓰는 연습용 API | 전체 | Spring Boot, JPA |
 | [BaekjoonHub](https://github.com/dlrfdnwkd/BaekjoonHub)<br>개인 수정판 | 푼 문제를 GitHub에 올리는 확장 프로그램 | 채점 결과를 빈 값으로 읽던 오류 수정 | JavaScript |
