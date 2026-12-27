@@ -28,21 +28,28 @@
 |---|---|
 | **계층 구조** | 요청 처리, 업무 규칙, DB 접근을 나눈 서버에 기능 추가 |
 | **UseCase 단위 구조** | 기능마다 코드를 한 묶음으로 모으는 구조로 개발 |
-| **서버 나누기** | 주 서버와, 문서 출력·ERP 연동을 맡는 작업 서버를 나눠 개발 |
+| **주 서버와 작업 서버** | 주 서버와, 문서 출력·ERP 연동을 맡는 작업 서버 양쪽에서 기능 개발 |
 | **오래된 코드와 함께 가기** | 이전 구조와 새 구조가 함께 있는 서버에서 개발하고 유지보수 |
 
 ## 대표 프로젝트
 
 카드를 누르면 저장소로 갑니다.
 
-<a href="https://github.com/dlrfdnwkd/computer-science"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-computer-science-dark.svg"><img src="images/card-computer-science-light.svg" alt="computer-science. 지식 정리 · 2021~. 백엔드와 AI 시대에 필요한 지식을. 쉽게 설명할 수 있을 때까지 정리. Java, SQL, 연습 문제" width="410"></picture></a>
-<a href="https://github.com/dlrfdnwkd/ai-workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-ai-workspace-dark.svg"><img src="images/card-ai-workspace-light.svg" alt="ai-workspace. 작업 규칙 · 2026. 여러 AI 코딩 도구를 바꿔 써도. 파일만 읽고 일을 이어 가는 구조. AI 도구, 독립 리뷰" width="410"></picture></a>
-<a href="https://github.com/dlrfdnwkd/Team_MLD"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-team-mld-dark.svg"><img src="images/card-team-mld-light.svg" alt="Team MLD. 3인 팀 · 2019. 카메라로 차종과 번호판 인식. 맡은 일: 카메라 두 대 동시 인식, 번호 정하기. C, YOLO, MySQL" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/computer-science"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-computer-science-dark.svg"><img src="images/card-computer-science-light.svg" alt="computer-science. 지식 정리 · 2021~. 백엔드와 AI 시대에 필요한 지식을 쉽게 설명할 수 있을 때까지 정리. Java, SQL, 연습 문제" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/ai-workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-ai-workspace-dark.svg"><img src="images/card-ai-workspace-light.svg" alt="ai-workspace. 작업 규칙 · 2026. 여러 AI 코딩 도구를 바꿔 써도 파일만 읽고 일을 이어 가는 구조. AI 도구, 독립 리뷰" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/Team_MLD"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-team-mld-dark.svg"><img src="images/card-team-mld-light.svg" alt="Team MLD. 3인 팀 · 2019. 카메라로 차종과 번호판 인식. 맡은 일: 카메라 두 대 동시 인식, 프레임을 모아 번호 결정. C, YOLO, MySQL" width="410"></picture></a>
 <a href="https://github.com/dlrfdnwkd/Webponent"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-webponent-dark.svg"><img src="images/card-webponent-light.svg" alt="Webponent. 개인 · 2019. 엑셀의 특허 정보를 웹 차트로. 맡은 일: 전체. 차트는 Webponent 컴포넌트. Spring MVC, MySQL" width="410"></picture></a>
 <a href="https://github.com/dlrfdnwkd/openSource"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-budget-dark.svg"><img src="images/card-budget-light.svg" alt="가계부. 3인 팀 · 2018. 달력에 수입·지출·일정을 적는 프로그램. 맡은 일: 로그인, 입력, 목표 금액, 월별 보고서. JavaFX, MySQL" width="410"></picture></a>
 <a href="https://github.com/dlrfdnwkd/ATM"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-atm-dark.svg"><img src="images/card-atm-light.svg" alt="ATM. 개인 · 2023. 계층을 나누고 테스트를 쓰는 연습용 API. 맡은 일: 전체. Spring Boot, JPA" width="410"></picture></a>
 
 먼저 읽을 글: [SOLID](https://github.com/dlrfdnwkd/computer-science/blob/main/Design/SOLID.md) · [정렬을 그림으로](https://github.com/dlrfdnwkd/computer-science/tree/main/Algorithm/Sorting-algorithm) · [세 언어 비교](https://github.com/dlrfdnwkd/computer-science/blob/main/Language/%EC%84%B8%20%EC%96%B8%EC%96%B4%20%EB%B9%84%EA%B5%90.md) · [버그 잡기 연습 문제](https://github.com/dlrfdnwkd/computer-science/tree/main/Practice)
+
+<details>
+<summary>다른 프로젝트와 처음 배울 때 만든 것</summary>
+
+[BaekjoonHub 수정판](https://github.com/dlrfdnwkd/BaekjoonHub)(채점 결과 읽기 오류 수정) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
+
+</details>
 
 ## 쓰는 기술
 
@@ -51,13 +58,6 @@
 | **서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
 | **개인 프로젝트** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) |
 | **도구** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
-
-<details>
-<summary>더 보기</summary>
-
-[BaekjoonHub 수정판](https://github.com/dlrfdnwkd/BaekjoonHub) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
-
-</details>
 
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
