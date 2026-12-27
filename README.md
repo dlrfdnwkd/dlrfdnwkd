@@ -47,7 +47,7 @@
 <details>
 <summary>다른 프로젝트와 처음 배울 때 만든 것</summary>
 
-[BaekjoonHub 수정판](https://github.com/dlrfdnwkd/BaekjoonHub)(채점 결과 읽기 오류 수정) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
+[BaekjoonHub 수정판](https://github.com/dlrfdnwkd/BaekjoonHub)(채점 결과 읽기 오류 수정) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [바둑알 나눠 갖기](https://github.com/dlrfdnwkd/stack-thread)(스레드 연습) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
 
 </details>
 
@@ -56,28 +56,31 @@
 | 프로젝트 | 내용 | 맡은 일 |
 |---|---|---|
 | [**토링**](https://github.com/dlrfdnwkd/CPS-Mento-Menti_)<br>3인 팀 · 2018 | 멘토와 멘티를 잇는 웹 서비스. Spring, MySQL, jQuery | 멘토 게시판과 그룹 멘토링 게시판, 매칭과 그룹 만들기, 모집 마감 확인 |
-| **스마트 플랜트**<br>3인 팀 · 2019 | 흙이 마르면 물을 주고 어두우면 LED를 켜는 화분. 블루투스로 휴대폰 앱과 연결 | 팀장, 아두이노 회로도와 구현 |
-| **영어 단어 암기(C)**<br>3인 팀 · 2019 | 단어 연습, 시험, 게임이 있는 콘솔 프로그램. MySQL 사용 | 회원 관리, 단어·세트 관리, 단어 연습, 산성비 게임 |
-| **영어 단어 암기(Java)**<br>4인 팀 · 2017 | 단어를 직접 넣어 외우는 데스크톱 프로그램. JavaFX, Swing, MySQL | 연습하기, 시험 보기 |
+| [**스마트 플랜트**](https://github.com/dlrfdnwkd/smart-plant)<br>3인 팀 · 2019 | 흙이 마르면 물을 주고 어두우면 LED를 켜는 화분. 블루투스로 휴대폰 앱과 연결 | 팀장, 아두이노 회로도와 구현 |
+| [**영어 단어 암기(C)**](https://github.com/dlrfdnwkd/english-word-practice)<br>3인 팀 · 2019 | 단어 연습, 시험, 게임이 있는 콘솔 프로그램. MySQL 사용 | 회원 관리, 단어·세트 관리, 단어 연습, 산성비 게임 |
+| [**영어 단어 암기(Java)**](https://github.com/dlrfdnwkd/english-master-program)<br>4인 팀 · 2017 | 단어를 직접 넣어 외우는 데스크톱 프로그램. JavaFX, Swing, MySQL | 연습하기, 시험 보기 |
 
 ## 쓰는 기술
 
-| 분야 | 기술 |
+| 분류 | 기술 |
 |---|---|
-| **회사 서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
-| **개인 프로젝트 서버** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![H2](https://img.shields.io/badge/H2-09476B?style=flat-square&logo=h2database&logoColor=white) |
-| **화면** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square) ![Swing](https://img.shields.io/badge/Swing-4B5563?style=flat-square) |
-| **C와 임베디드** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) |
-| **도구** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
+| **언어** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) |
+| **프레임워크와 라이브러리** | ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square) ![Swing](https://img.shields.io/badge/Swing-4B5563?style=flat-square) ![Apache POI](https://img.shields.io/badge/Apache_POI-4B5563?style=flat-square) ![PDFBox](https://img.shields.io/badge/PDFBox-4B5563?style=flat-square) |
+| **데이터베이스** | ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square) ![H2](https://img.shields.io/badge/H2-09476B?style=flat-square&logo=h2database&logoColor=white) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) |
+| **테스트, 빌드, 배포** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Tomcat](https://img.shields.io/badge/Tomcat-B8860B?style=flat-square&logo=apachetomcat&logoColor=white) |
+| **개발 도구** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![SVN](https://img.shields.io/badge/SVN-809CC9?style=flat-square&logo=subversion&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) |
+| **AI 도구** | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111827?style=flat-square) ![Orca](https://img.shields.io/badge/Orca-4B5563?style=flat-square) |
+
+**회사에서 쓰는 것:** Java, SQL, Spring, MyBatis, Apache POI(엑셀), PDFBox(PDF), MariaDB, SQL Server, Liquibase(DB 변경 관리), JUnit, Maven, Jenkins, Tomcat, 그리고 Arduino를 뺀 개발 도구와 AI 도구입니다.
 
 수업과 팀 과제로 다뤄 본 것: oneM2M(사물인터넷 표준 플랫폼), App Inventor(블록으로 만드는 안드로이드 앱), 안드로이드 기초
 
 ## 커밋으로 보면
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-time-dark.svg"><img src="images/card-time-light.svg" alt="저녁에 가장 많이 커밋. 아침 6~12시 41회, 낮 12~18시 206회, 저녁 18~24시 232회, 밤 0~6시 67회. 한국 시간 기준 · 회사 저장소와 AI와 함께 쓴 커밋 제외" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-lang-dark.svg"><img src="images/card-lang-light.svg" alt="많이 쓴 언어. Java 359회, SQL 82회, FXML 43회, C 24회, JSP 12회. 직접 쓴 커밋 546개 가운데 그 언어를 고친 비율 · 회사 제외" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-time-dark.svg"><img src="images/card-time-light.svg" alt="낮에 가장 많이 커밋. 아침 6~12시 1,684회, 낮 12~18시 2,936회, 저녁 18~24시 534회, 밤 0~6시 67회. 한국 시간 · 회사 4,678개와 개인 543개 · AI와 함께 쓴 것 제외" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-lang-dark.svg"><img src="images/card-lang-light.svg" alt="많이 쓴 언어. Java 4,007회, MyBatis XML 613회, SQL 259회, FXML 40회, C 24회. 그 언어를 고친 커밋의 비율 · 회사와 개인 · AI와 함께 쓴 것 제외" width="410"></picture>
 
-2026년 12월 27일에 센 숫자입니다. 546개 가운데 359개는 코딩 문제 풀이입니다. 문서(Markdown)는 언어에서 뺐습니다.
+2026년 12월 27일에 센 숫자입니다. 회사 커밋 4,678개와 개인 커밋 543개를 더했고, 개인 커밋 가운데 378개는 코딩 문제 풀이입니다. AI와 함께 쓴 커밋 1,138개는 뺐습니다. MyBatis XML은 SQL을 적는 파일입니다. 문서와 설정 파일은 언어에서 뺐습니다.
 
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
