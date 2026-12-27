@@ -51,18 +51,34 @@
 
 </details>
 
+## 저장소에 없는 학교 프로젝트
+
+| 프로젝트 | 내용 | 맡은 일 |
+|---|---|---|
+| **스마트 플랜트**<br>3인 팀 · 2019 | 흙이 마르면 물을 주고 어두우면 LED를 켜는 화분. 블루투스로 휴대폰 앱과 연결 | 팀장, 아두이노 회로와 구현 |
+| **영어 단어 암기**<br>3인 팀 · 2019 | 단어 연습, 시험, 게임이 있는 콘솔 프로그램. C, MySQL | 회원 관리, 단어 연습, 산성비 게임 |
+| **영어 단어 암기(첫 버전)**<br>4인 팀 · 2017 | 단어를 직접 넣어 외우는 데스크톱 프로그램. Java, JavaFX, Swing, MySQL | 연습하기, 시험 보기 |
+
 ## 쓰는 기술
 
 | 분야 | 기술 |
 |---|---|
-| **서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
-| **개인 프로젝트** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) |
+| **회사 서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
+| **개인 프로젝트 서버** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![H2](https://img.shields.io/badge/H2-09476B?style=flat-square&logo=h2database&logoColor=white) |
+| **화면** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square) ![Swing](https://img.shields.io/badge/Swing-4B5563?style=flat-square) |
+| **C와 임베디드** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) |
 | **도구** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
+
+수업과 팀 과제로 다뤄 본 것: oneM2M(사물인터넷 표준 플랫폼), App Inventor(블록으로 만드는 안드로이드 앱), 안드로이드 기초
 
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
 - **눈앞의 증상보다 원인.** 고친 뒤에는 왜 생겼는지 남깁니다.
 - **확인한 것과 짐작한 것을 나눠 적습니다.**
 
-## 전공과 자격
-컴퓨터공학 전공(2020년 졸업) · 정보처리기사(2019년)
+## 전공과 자격, 활동
+- **전공:** 컴퓨터공학(2020년 졸업)
+- **자격:** 정보처리기사(2019년)
+- **학회:** YOLO로 차종과 번호판을 알아보는 연구를 함께 쓰고 CUTE 2019에서 발표(2019년 12월, 마카오)
+- **수상:** 인터넷 피해예방 콘텐츠 공모전 장려상(2018년)
+- **온라인 강좌:** 파이썬 기초, 머신러닝·딥러닝 기초, 웹 백엔드(2020년)
