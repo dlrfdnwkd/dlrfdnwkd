@@ -8,6 +8,8 @@
 - **PO(Product Owner):** 맡은 기능을 끝까지 책임집니다.
 - **CO(Customer Owner):** 맡은 고객에 관한 모든 일을 관리합니다.
 
+일하며 겪은 문제와 푼 방법은 [블로그](https://dlrfdnwkd.github.io)에 씁니다. 첫 글: [오류가 났는데 왜 데이터가 일부만 저장됐을까](https://dlrfdnwkd.github.io/posts/why-only-part-was-saved/)
+
 ## 회사에서 하는 일
 
 | 분야 | 하는 일 |
