@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" alt="GilWoo Lee, 쉽고 단순한 서버를 만드는 백엔드 개발자. 제조 업무 솔루션, Java, Spring, PO" width="100%">
+  <img src="images/banner-light.svg" alt="GilWoo Lee, 쉽고 단순한 서버를 만드는 백엔드 개발자. 기업용 솔루션, Java, Spring, PO, CO" width="100%">
 </picture>
 
-안녕하세요. 제조기업이 쓰는 업무 솔루션의 서버를 Java와 스프링으로 만듭니다. 2023년부터 백엔드 개발자로 일했고, 지금은 PO(제품 책임자)를 함께 맡아 **무엇을 만들지 정하는 일부터 설계와 개발까지** 합니다.
+안녕하세요. **기업에 필요한 모든 솔루션을 하나로** 만드는 일을 합니다. 지금은 제조기업에 집중하고 있습니다. 2023년부터 백엔드 개발자로 일했고, 현재 PO와 CO를 맡아 무엇을 만들지 정하는 일부터 설계와 개발까지 합니다.
 
 ## 회사에서 하는 일
 
@@ -44,7 +44,7 @@
 | 분야 | 기술 |
 |---|---|
 | **서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
-| **개인 프로젝트** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **개인 프로젝트** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) |
 | **도구** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
 
 ## 만들어 온 것
@@ -52,14 +52,15 @@
 | 프로젝트 | 무엇을 | 내가 맡은 일 | 기술 |
 |---|---|---|---|
 | [Team MLD](https://github.com/dlrfdnwkd/Team_MLD)<br>2019, 3인 팀 | 카메라로 차종과 번호판 인식 | 카메라 두 대를 동시에 인식하고, 여러 프레임의 결과를 모아 번호를 정하기 | C, YOLO, MySQL |
-| [토링](https://github.com/dlrfdnwkd/CPS-Mento-Menti_)<br>2018, 3인 팀 | 멘토와 멘티를 잇고 실시간 영상을 제공 | 매칭과 그룹 생성, 멘티 모집·그룹 게시판, 모집 기간 자동 마감 | Spring, MySQL |
+| [Webponent](https://github.com/dlrfdnwkd/Webponent)<br>2019, 개인 | 엑셀의 특허 정보를 웹 차트로 | 전체. 엑셀을 읽어 JSON으로 보내고 등록 연도별 차트 그리기 | Spring MVC, MySQL |
+| [가계부](https://github.com/dlrfdnwkd/openSource)<br>2018, 3인 팀 | 달력에 수입·지출·일정을 적는 데스크톱 프로그램 | 로그인, 수입·지출·일정 입력, 목표 금액, 월별 보고서 | JavaFX, MySQL |
 | [ATM](https://github.com/dlrfdnwkd/ATM)<br>2023, 개인 | 계층을 나누고 테스트를 쓰는 연습용 API | 전체 | Spring Boot, JPA |
 | [BaekjoonHub](https://github.com/dlrfdnwkd/BaekjoonHub)<br>개인 수정판 | 푼 문제를 GitHub에 올리는 확장 프로그램 | 채점 결과를 빈 값으로 읽던 오류 수정 | JavaScript |
 
 <details>
 <summary>처음 배울 때 만든 것</summary>
 
-[특허 엑셀을 차트로](https://github.com/dlrfdnwkd/Webponent) · [가계부(팀)](https://github.com/dlrfdnwkd/openSource) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
+[RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
 
 </details>
 
