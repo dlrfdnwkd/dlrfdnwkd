@@ -72,6 +72,13 @@
 
 수업과 팀 과제로 다뤄 본 것: oneM2M(사물인터넷 표준 플랫폼), App Inventor(블록으로 만드는 안드로이드 앱), 안드로이드 기초
 
+## 커밋으로 보면
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-time-dark.svg"><img src="images/card-time-light.svg" alt="저녁에 가장 많이 커밋. 아침 6~12시 41회, 낮 12~18시 206회, 저녁 18~24시 232회, 밤 0~6시 67회. 한국 시간 기준 · 회사 저장소와 AI와 함께 쓴 커밋 제외" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-lang-dark.svg"><img src="images/card-lang-light.svg" alt="많이 쓴 언어. Java 359회, SQL 82회, FXML 43회, C 24회, JSP 12회. 직접 쓴 커밋 546개 가운데 그 언어를 고친 비율 · 회사 제외" width="410"></picture>
+
+2026년 12월 27일에 센 숫자입니다. 546개 가운데 359개는 코딩 문제 풀이입니다. 문서(Markdown)는 언어에서 뺐습니다.
+
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
 - **눈앞의 증상보다 원인.** 고친 뒤에는 왜 생겼는지 남깁니다.

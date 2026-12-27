@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 210" role="img" aria-label="많이 쓴 언어. Java 359회, SQL 82회, FXML 43회, C 24회, JSP 12회. 직접 쓴 커밋 546개 가운데 그 언어를 고친 비율 · 회사 제외" font-family="Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect x="1" y="1" width="408" height="208" rx="14" fill="#111a2c" stroke="#2b3b59" stroke-width="1.5"/>
+<rect x="22" y="22" width="5" height="22" rx="2.5" fill="#35c79f"/>
+<text x="38" y="40" font-size="17.5" font-weight="700" text-anchor="start" fill="#eaf1ff">많이 쓴 언어</text>
+<text x="388" y="39" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">커밋 수 기준</text>
+<text x="22" y="71" font-size="13.5" font-weight="600" text-anchor="start" fill="#eaf1ff">Java</text><rect x="112" y="60" width="172" height="11" rx="5.5" fill="#2b3b59"/><rect x="112" y="60" width="113.1" height="11" rx="5.5" fill="#e58d6f"/><text x="388" y="70" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">359회 · 65.8%</text>
+<text x="22" y="96" font-size="13.5" font-weight="600" text-anchor="start" fill="#eaf1ff">SQL</text><rect x="112" y="85" width="172" height="11" rx="5.5" fill="#2b3b59"/><rect x="112" y="85" width="25.8" height="11" rx="5.5" fill="#7ea6f0"/><text x="388" y="95" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">82회 · 15.0%</text>
+<text x="22" y="121" font-size="13.5" font-weight="600" text-anchor="start" fill="#eaf1ff">FXML</text><rect x="112" y="110" width="172" height="11" rx="5.5" fill="#2b3b59"/><rect x="112" y="110" width="13.5" height="11" rx="5.5" fill="#7ea6f0"/><text x="388" y="120" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">43회 · 7.9%</text>
+<text x="22" y="146" font-size="13.5" font-weight="600" text-anchor="start" fill="#eaf1ff">C</text><rect x="112" y="135" width="172" height="11" rx="5.5" fill="#2b3b59"/><rect x="112" y="135" width="7.6" height="11" rx="5.5" fill="#7ea6f0"/><text x="388" y="145" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">24회 · 4.4%</text>
+<text x="22" y="171" font-size="13.5" font-weight="600" text-anchor="start" fill="#eaf1ff">JSP</text><rect x="112" y="160" width="172" height="11" rx="5.5" fill="#2b3b59"/><rect x="112" y="160" width="6" height="11" rx="5.5" fill="#7ea6f0"/><text x="388" y="170" font-size="12.5" font-weight="400" text-anchor="end" fill="#a3b6d6">12회 · 2.2%</text>
+<text x="22" y="194" font-size="12" font-weight="400" text-anchor="start" fill="#a3b6d6">직접 쓴 커밋 546개 가운데 그 언어를 고친 비율 · 회사 제외</text>
+</svg>
