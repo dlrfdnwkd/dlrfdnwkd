@@ -22,58 +22,64 @@
 
 회사 일은 비공개라 이곳에는 분야만 적었습니다.
 
-## 따로 하는 것
+## 다뤄 본 서버 구조
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| 구조 | 한 일 |
+|---|---|
+| **계층 구조** | 요청 처리, 업무 규칙, DB 접근을 나눈 서버에 기능 추가 |
+| **UseCase 단위 구조** | 기능마다 코드를 한 묶음으로 모으는 구조로 개발 |
+| **주 서버와 작업 서버** | 주 서버와, 문서 출력·ERP 연동을 맡는 작업 서버 양쪽에서 기능 개발 |
+| **오래된 코드와 함께 가기** | 이전 구조와 새 구조가 함께 있는 서버에서 개발하고 유지보수 |
 
-### 📚 [computer-science](https://github.com/dlrfdnwkd/computer-science)
-백엔드와 AI 시대에 필요한 지식을 **쉽게 설명할 수 있을 때까지** 정리합니다. 실행할 수 있는 예시는 직접 돌려 보고, 그림과 질문, 해설을 함께 둡니다.
+## 대표 프로젝트
 
-[SOLID](https://github.com/dlrfdnwkd/computer-science/blob/main/Design/SOLID.md) · [정렬을 그림으로](https://github.com/dlrfdnwkd/computer-science/tree/main/Algorithm/Sorting-algorithm) · [세 언어 비교](https://github.com/dlrfdnwkd/computer-science/blob/main/Language/%EC%84%B8%20%EC%96%B8%EC%96%B4%20%EB%B9%84%EA%B5%90.md)
+카드를 누르면 저장소로 갑니다.
 
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/dlrfdnwkd/computer-science"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-computer-science-dark.svg"><img src="images/card-computer-science-light.svg" alt="computer-science. 지식 정리 · 2021~. 백엔드와 AI 시대에 필요한 지식을 쉽게 설명할 수 있을 때까지 정리. Java, SQL, 연습 문제" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/ai-workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-ai-workspace-dark.svg"><img src="images/card-ai-workspace-light.svg" alt="ai-workspace. 작업 규칙 · 2026. 여러 AI 코딩 도구를 바꿔 써도 파일만 읽고 일을 이어 가는 구조. AI 도구, 독립 리뷰" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/Team_MLD"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-team-mld-dark.svg"><img src="images/card-team-mld-light.svg" alt="Team MLD. 3인 팀 · 2019. 카메라로 차종과 번호판 인식. 맡은 일: 카메라 두 대 동시 인식, 프레임을 모아 번호 결정. C, YOLO, MySQL" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/Webponent"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-webponent-dark.svg"><img src="images/card-webponent-light.svg" alt="Webponent. 개인 · 2019. 엑셀의 특허 정보를 웹 차트로. 맡은 일: 전체. 차트는 Webponent 컴포넌트. Spring MVC, MySQL" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/openSource"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-budget-dark.svg"><img src="images/card-budget-light.svg" alt="가계부. 3인 팀 · 2018. 달력에 수입·지출·일정을 적는 프로그램. 맡은 일: 로그인, 입력, 목표 금액, 월별 보고서. JavaFX, MySQL" width="410"></picture></a>
+<a href="https://github.com/dlrfdnwkd/ATM"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-atm-dark.svg"><img src="images/card-atm-light.svg" alt="ATM. 개인 · 2023. 계층을 나누고 테스트를 쓰는 연습용 API. 맡은 일: 전체. Spring Boot, JPA" width="410"></picture></a>
 
-### 🤖 [ai-workspace](https://github.com/dlrfdnwkd/ai-workspace)
-여러 AI 코딩 도구를 바꿔 써도 파일만 읽고 일을 이어 갈 수 있는 작업 공간의 구조와 규칙입니다.
+먼저 읽을 글: [SOLID](https://github.com/dlrfdnwkd/computer-science/blob/main/Design/SOLID.md) · [정렬을 그림으로](https://github.com/dlrfdnwkd/computer-science/tree/main/Algorithm/Sorting-algorithm) · [세 언어 비교](https://github.com/dlrfdnwkd/computer-science/blob/main/Language/%EC%84%B8%20%EC%96%B8%EC%96%B4%20%EB%B9%84%EA%B5%90.md) · [버그 잡기 연습 문제](https://github.com/dlrfdnwkd/computer-science/tree/main/Practice)
 
-지침은 한 곳에, 상태는 파일에, 만든 쪽과 검토하는 쪽은 따로 둡니다.
+<details>
+<summary>다른 프로젝트와 처음 배울 때 만든 것</summary>
 
-</td>
-</tr>
-</table>
+[BaekjoonHub 수정판](https://github.com/dlrfdnwkd/BaekjoonHub)(채점 결과 읽기 오류 수정) · [RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
+
+</details>
+
+## 학교 팀 프로젝트
+
+| 프로젝트 | 내용 | 맡은 일 |
+|---|---|---|
+| [**토링**](https://github.com/dlrfdnwkd/CPS-Mento-Menti_)<br>3인 팀 · 2018 | 멘토와 멘티를 잇는 웹 서비스. Spring, MySQL, jQuery | 멘토 게시판과 그룹 멘토링 게시판, 매칭과 그룹 만들기, 모집 마감 확인 |
+| **스마트 플랜트**<br>3인 팀 · 2019 | 흙이 마르면 물을 주고 어두우면 LED를 켜는 화분. 블루투스로 휴대폰 앱과 연결 | 팀장, 아두이노 회로도와 구현 |
+| **영어 단어 암기(C)**<br>3인 팀 · 2019 | 단어 연습, 시험, 게임이 있는 콘솔 프로그램. MySQL 사용 | 회원 관리, 단어·세트 관리, 단어 연습, 산성비 게임 |
+| **영어 단어 암기(Java)**<br>4인 팀 · 2017 | 단어를 직접 넣어 외우는 데스크톱 프로그램. JavaFX, Swing, MySQL | 연습하기, 시험 보기 |
 
 ## 쓰는 기술
 
 | 분야 | 기술 |
 |---|---|
-| **서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
-| **개인 프로젝트** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) |
-| **도구** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
+| **회사 서버** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) |
+| **개인 프로젝트 서버** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white) ![MyBatis](https://img.shields.io/badge/MyBatis-B22222?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![H2](https://img.shields.io/badge/H2-09476B?style=flat-square&logo=h2database&logoColor=white) |
+| **화면** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square) ![Swing](https://img.shields.io/badge/Swing-4B5563?style=flat-square) |
+| **C와 임베디드** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) |
+| **도구** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
 
-## 만들어 온 것
-
-| 프로젝트 | 무엇을 | 내가 맡은 일 | 기술 |
-|---|---|---|---|
-| [Team MLD](https://github.com/dlrfdnwkd/Team_MLD)<br>2019, 3인 팀 | 카메라로 차종과 번호판 인식 | 카메라 두 대를 동시에 인식하고, 여러 프레임의 결과를 모아 번호를 정하기 | C, YOLO, MySQL |
-| [Webponent](https://github.com/dlrfdnwkd/Webponent)<br>2019, 개인 | 엑셀의 특허 정보를 웹 차트로 | 전체. 엑셀을 읽어 JSON으로 보내고 Webponent 차트 컴포넌트로 등록 연도별 차트 그리기 | Spring MVC, MySQL |
-| [가계부](https://github.com/dlrfdnwkd/openSource)<br>2018, 3인 팀 | 달력에 수입·지출·일정을 적는 데스크톱 프로그램 | 로그인, 수입·지출·일정 입력, 목표 금액, 월별 보고서 | JavaFX, MySQL |
-| [ATM](https://github.com/dlrfdnwkd/ATM)<br>2023, 개인 | 계층을 나누고 테스트를 쓰는 연습용 API | 전체 | Spring Boot, JPA |
-| [BaekjoonHub](https://github.com/dlrfdnwkd/BaekjoonHub)<br>개인 수정판 | 푼 문제를 GitHub에 올리는 확장 프로그램 | 채점 결과를 빈 값으로 읽던 오류 수정 | JavaScript |
-
-<details>
-<summary>처음 배울 때 만든 것</summary>
-
-[RFID 위치 추정](https://github.com/dlrfdnwkd/Passive-UHF-RFID-Data-Position) · [이진 탐색 트리](https://github.com/dlrfdnwkd/BinaryTree) · [정렬 속도 비교](https://github.com/dlrfdnwkd/Sort-Algorithm-Performance-Analysis) · [전위 표기법](https://github.com/dlrfdnwkd/Prefix-Notation) · [7세그먼트](https://github.com/dlrfdnwkd/SevenSegmentGUI) · [인사 관리](https://github.com/dlrfdnwkd/Personnel-Management) · [회원 게시판](https://github.com/dlrfdnwkd/spring-bulletin-board) · [스프링 부트 연습](https://github.com/dlrfdnwkd/spring_boot_example)
-
-</details>
+수업과 팀 과제로 다뤄 본 것: oneM2M(사물인터넷 표준 플랫폼), App Inventor(블록으로 만드는 안드로이드 앱), 안드로이드 기초
 
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
 - **눈앞의 증상보다 원인.** 고친 뒤에는 왜 생겼는지 남깁니다.
 - **확인한 것과 짐작한 것을 나눠 적습니다.**
 
-## 전공과 자격
-컴퓨터공학 전공(2020년 졸업) · 정보처리기사(2019년)
+## 전공과 자격, 활동
+- **전공:** 컴퓨터공학(2020년 졸업)
+- **자격:** 정보처리기사(2019년)
+- **학회:** YOLO로 차종과 번호판을 알아보는 연구를 함께 쓰고 CUTE 2019에서 발표(2019년 12월, 마카오)
+- **수상:** 인터넷 피해예방 콘텐츠 공모전 장려상(2인 팀, 2018년)
+- **온라인 강좌:** 파이썬 기초, 머신러닝·딥러닝 기초, 웹 백엔드(2020년)
