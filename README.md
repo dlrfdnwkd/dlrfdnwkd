@@ -79,15 +79,16 @@
 
 ## 커밋으로 보면
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-time-dark.svg"><img src="images/card-time-light.svg" alt="낮에 가장 많이 커밋. 아침 6~12시 1,684회, 낮 12~18시 2,936회, 저녁 18~24시 534회, 밤 0~6시 67회. 한국 시간 · 회사 4,678개와 개인 543개 · AI와 함께 쓴 것 제외" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-lang-dark.svg"><img src="images/card-lang-light.svg" alt="많이 쓴 언어. Java 4,007회, MyBatis XML 613회, SQL 259회, FXML 40회, C 24회. 그 언어를 고친 커밋의 비율 · 회사와 개인 · AI와 함께 쓴 것 제외" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-time-dark.svg"><img src="images/card-time-light.svg" alt="낮에 가장 많이 커밋. 아침 6~12시 30.7%, 낮 12~18시 55.3%, 저녁 18~24시 12.9%, 밤 0~6시 1.1%. 한국 시간 · 회사 5,672개와 개인 690개 · AI와 함께 쓴 것 포함" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-lang-dark.svg"><img src="images/card-lang-light.svg" alt="많이 쓴 언어. Java 71.7%, XML 12.7%, SQL 5.5%, HTML 2.2%, JavaScript 1.9%. 그 언어를 고친 커밋의 비율 · 회사와 개인 · AI와 함께 쓴 것 포함" width="410"></picture>
 
-2026년 12월 27일에 센 숫자입니다. 회사 커밋 4,678개와 개인 커밋 543개를 더했고, 개인 커밋 가운데 378개는 코딩 문제 풀이입니다. AI와 함께 쓴 커밋 1,138개는 뺐습니다. MyBatis XML은 SQL을 적는 파일입니다. 문서와 설정 파일은 언어에서 뺐습니다.
+2026년 12월 27일에 센 숫자입니다. 회사 커밋 5,672개와 개인 커밋 690개를 더했고, 개인 커밋 가운데 378개는 코딩 문제 풀이입니다. 전체 6,362개 가운데 1,141개는 AI와 함께 썼습니다. 커밋에 남은 공동 작성 표시로 셌습니다. XML은 대부분 SQL을 적는 MyBatis 파일입니다. 문서와 설정 파일은 언어에서 뺐습니다.
 
 ## 일하는 방식
 - **더 쉽고 단순하게.** 기능을 더하기 전에 없앨 것을 먼저 찾습니다.
 - **눈앞의 증상보다 원인.** 고친 뒤에는 왜 생겼는지 남깁니다.
 - **확인한 것과 짐작한 것을 나눠 적습니다.**
+- **AI와 함께 만들고, 따로 검토합니다.** 개인 저장소에서는 만드는 데 참여하지 않은 AI에게 검토를 맡기고, 합칠지는 직접 정합니다.
 
 ## 전공과 자격, 활동
 - **전공:** 컴퓨터공학(2020년 졸업)
